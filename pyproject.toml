@@ -14,6 +14,14 @@ classifiers = [
     "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
     "Operating System :: OS Independent",
 ]
+dependencies = [
+  "black",
+  "flake8",
+  "Pillow",
+  "pre-commit",
+  "pydantic",
+  "pytest"
+]
 
 [project.scripts]
 my-script = "pyknit.pyknit:main"
