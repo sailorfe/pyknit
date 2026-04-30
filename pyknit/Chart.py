@@ -101,73 +101,73 @@ stitch_legend = {  # Default legend. Incomplete for now.
 stitch_legend_japanese = {  # Legend for Japanese Symbols. Only a portion of available symbols provided.
     "NA": Stitch(
         instruction="no stitch", 
-        symbol=os.path.join(symbol_dir + "\japanese", "no-stitch.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "no-stitch.png"), width=1),
     "k": Stitch(
         instruction="knit", 
-        symbol=os.path.join(symbol_dir + "\japanese", "box.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "box.png"), width=1),
     "ktbl": Stitch(
         instruction="knit through the back loop", 
-        symbol=os.path.join(symbol_dir + "\japanese", "ktbl.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "ktbl.png"), width=1),
     "k2tog": Stitch(
         instruction="knit two together", 
-        symbol=os.path.join(symbol_dir + "\japanese", "k2tog.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "k2tog.png"), width=1),
     "k3tog": Stitch(
         instruction="knit three together", 
-        symbol=os.path.join(symbol_dir + "\japanese", "k3tog.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "k3tog.png"), width=1),
     "k4tog": Stitch(
         instruction="knit four together", 
-        symbol=os.path.join(symbol_dir + "\japanese", "k4tog.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "k4tog.png"), width=1),
     "yo": Stitch(
         instruction="yarn over", 
-        symbol=os.path.join(symbol_dir + "\japanese", "yarn_over.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "yarn_over.png"), width=1),
     "byo": Stitch(
         instruction="backwards yarn over", 
-        symbol=os.path.join(symbol_dir + "\japanese", "byo.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "byo.png"), width=1),
     "p": Stitch(
         instruction="purl", 
-        symbol=os.path.join(symbol_dir + "\japanese", "purl.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "purl.png"), width=1),
     "ptbl": Stitch(
         instruction="purl through the back loop", 
-        symbol=os.path.join(symbol_dir + "\japanese", "ptbl.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "ptbl.png"), width=1),
     "p2tog": Stitch(
         instruction="purl two together", 
-        symbol=os.path.join(symbol_dir + "\japanese", "p2tog.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "p2tog.png"), width=1),
     "ssk": Stitch(
         instruction="[slip 1 kwise] twice, return both back to LN, k2togtbl",
-        symbol=os.path.join(symbol_dir + "\japanese", "ssk.png"), width=1),  # left leaning decrease
+        symbol=os.path.join(symbol_dir + "japanese", "ssk.png"), width=1),  # left leaning decrease
     "skp": Stitch(
         instruction="slip knit pass over (same as ssk)", 
-        symbol=os.path.join(symbol_dir + "\japanese", "ssk.png"), width=1),  # left leaning decrease
+        symbol=os.path.join(symbol_dir + "japanese", "ssk.png"), width=1),  # left leaning decrease
     "ssp": Stitch(
         instruction="[slip 1 kwise] twice, slip 2 stitches back to LN, then p2togtbl",
-        symbol=os.path.join(symbol_dir + "\japanese", "ssp.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "ssp.png"), width=1),
     "sk2togp": Stitch(
         instruction="slip 1 kwise, k2tog, psso", 
-        symbol=os.path.join(symbol_dir + "\japanese", "sk2togp"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "sk2togp"), width=1),
     "sl2kp2": Stitch(
         instruction="sl 2 sts together kwise, k1, psso",
-        symbol=os.path.join(symbol_dir + "\japanese", "sl2kp2.png"), width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "sl2kp2.png"), width=1),
     "s3kp3": Stitch(
         instruction="[slip 1 kwise] 3 times, k1, psso", 
-        symbol=os.path.join(symbol_dir + "\japanese", "s3kp3"),width=1),
+        symbol=os.path.join(symbol_dir + "japanese", "s3kp3"),width=1),
     "C1-1L": Stitch(
         instruction="With RN, go behind first st and k second st without removing; k first st, slip both off LN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C1-1L.png"), width=2),
+        symbol=os.path.join(symbol_dir + "japanese", "C1-1L.png"), width=2),
     "C1-1R": Stitch(
         instruction="with RN, go in front of first st and k second st without removing; k first st, slip both off LN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C1-1R.png"), width=2),
+        symbol=os.path.join(symbol_dir + "japanese", "C1-1R.png"), width=2),
     "C1-1PL": Stitch(
         instruction="With RN, go behind first st and p second st without removing; k first st, slip both off LN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C1-1PL.png"), width=2),
+        symbol=os.path.join(symbol_dir + "japanese", "C1-1PL.png"), width=2),
     "C1-1PR": Stitch(
         instruction="With RN, go in front of first st and k second st without removing, p first st, slip both off LN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C1-1PR.png"), width=2),
+        symbol=os.path.join(symbol_dir + "japanese", "C1-1PR.png"), width=2),
     "C4L": Stitch(
         instruction="Place 1 st on CN, hold to front, k3; k1 from CN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C4L.png"), width=4),
+        symbol=os.path.join(symbol_dir + "japanese", "C4L.png"), width=4),
     "C4R": Stitch(
         instruction="Place 3 sts on CN, hold to back, k1; k3 from CN",
-        symbol=os.path.join(symbol_dir + "\japanese", "C4R.png"), width=4),
+        symbol=os.path.join(symbol_dir + "japanese", "C4R.png"), width=4),
 
 }
 
